@@ -1,0 +1,88 @@
+/* Estilos generales del contenedor */
+.contador-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 600;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+/* Estilo para el número del contador */
+.conteo-display {
+    font-size: 4em;
+    font-weight: bold;
+    color: #007bff;
+    margin: 10px 0 25px 0;
+}
+
+/* Contenedor de botones */
+.botones-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Estilo base para todos los botones */
+.decrementar-button,
+.incrementar-button,
+.reiniciar-button {
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo del botón Incrementar (verde) */
+.incrementar-button {
+    background-color: #28a745;
+    color: white;
+}
+
+.incrementar-button:hover {
+    background-color: #218838;
+}
+
+/* Estilo del botón Decrementar (rojo) */
+.decrementar-button {
+    background-color: #dc3545;
+    color: white;
+}
+
+.decrementar-button:hover:not(:disabled) {
+    background-color: #c82333;
+}
+
+/* Estilo cuando el botón está deshabilitado */
+.decrementar-button:disabled {
+    background-color: #f8d7da;
+    color: #721c24;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Estilo del texto de restricción */
+.restriccion-text {
+    color: #dc3545;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+/* Estilo de Reiniciar */
+
+.reiniciar-button {
+    background-color: #ddd;
+}
